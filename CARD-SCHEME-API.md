@@ -6,7 +6,7 @@ Path-Params -- `card_number` type String
 
 __Response_Body__
 
-```javascripts
+```javascript
 {
     "success": true,
     "message": "successful",
@@ -17,3 +17,26 @@ __Response_Body__
     }
 }
 ```
+
+### Number of hits (Hit Count) 
+
+`GET /card-scheme/stats?start=0&limit=3`
+
+Path-Params -- `start`: type -> `int`; `limit`: type -> `int`
+
+__Response_Body__
+
+```javascript
+{
+    "success": true,
+    "start": 0,
+    "limit": 2,
+    "size": 1,
+    "payload": {
+        "506104": 1
+    }
+}
+```
+               
+
+
